@@ -1,0 +1,11 @@
+
+["Maleficium Common Configs"]
+	#The chance for a player to turn into a vampire when killed by a witch. (0.0 = 0% chance, 1.0 = 100% chance)
+	"Vampire Witch Turn Chance" = 0.5
+	#The multiplier for a player vampire's strength. (0.1 = 10% increase)
+	"Vampire Strength Multiplier" = 0.4
+	#The amount to increase a vampire's health by. (1 heart = 2.0)
+	"Vampire Health Increase" = 10.0
+	#If true, vampires will not die unless damaged by fire, sunlight, or a wooden sword.
+	"Near Immortal Vampires" = true
+
